@@ -15,8 +15,7 @@ name: crawl
 # site quietly stopped moving.
 
 on:
-  schedule:
-    - cron: '0 2 * * *' # 02:00 UTC, daily
+  # Manual runs only: the daily schedule was removed to stop recurring costs.
   workflow_dispatch:
     inputs:
       limit:
